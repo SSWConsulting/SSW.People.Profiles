@@ -67,13 +67,13 @@ quoteAuthor: "Isaac Newton"
 [[imgBadge]]
 | ![Scrum](../badges/Business-scrum.png)
 
-Eddie is an SSW Software Developer specialising in AI and agentic application development. He builds production LLM systems for clients in regulated domains, covering RAG over large legal and legislative sources, agentic platforms, MCP integrations, and the evaluation harnesses that prove they work. He led development of Beryl, the Australian Payroll Association's AI payroll assistant, which won AI Innovator (Accountancy Services) at the 2025 Australian AI Awards. Eddie is a GitHub Certified Agentic AI Developer and holds a Bachelor of Advanced Computing (Software Development) from The University of Sydney.
+Eddie is an SSW Software Developer specialising in AI and agentic application development. He builds production LLM systems for clients in regulated domains, covering RAG over large legal and legislative sources, agentic platforms, MCP integrations, and the evaluation harnesses that prove they work. He is a developer on Beryl, the Australian Payroll Association's AI payroll assistant, which won AI Innovator (Accountancy Services) at the 2025 Australian AI Awards. Eddie is a GitHub Certified Agentic AI Developer and holds a Bachelor of Advanced Computing (Software Development) from The University of Sydney.
 
 ## Featured Projects
 
 **Beryl - Award-Winning AI Payroll Assistant (Australian Payroll Association)**
 
-Eddie led the development of Beryl, an AI assistant that answers complex payroll and industrial relations questions for Australian Payroll Association members. Beryl answers only from APA's vetted knowledge base, Fair Work awards, enterprise agreements and live government pages, and hands anything that looks like legal advice to a human specialist through HubSpot. Over 1,200 members have accounts, and APA reports more than 31,000 questions answered since launch.
+Eddie is part of the SSW team building Beryl, an AI assistant that answers complex payroll and industrial relations questions for Australian Payroll Association members. Beryl answers only from APA's vetted knowledge base, Fair Work awards, enterprise agreements and live government pages, and hands anything that looks like legal advice to a human specialist through HubSpot. Over 1,200 members have accounts, and APA reports more than 31,000 questions answered since launch.
 
 - Won **AI Innovator (Accountancy Services)** at the 2025 Australian AI Awards
 - Lifted benchmark accuracy from **46.7% to 74.2%** on an expert-graded question set by restructuring the retrieval pipeline and comparing agentic and workflow architectures
@@ -82,7 +82,7 @@ Eddie led the development of Beryl, an AI assistant that answers complex payroll
 
 **AI Advice Compliance Platform**
 
-Eddie was the lead developer on a platform that audits financial advice documents against a 132-question regulatory checklist for a financial advice compliance client. Results were benchmarked against human auditors.
+Eddie was a developer on a platform that audits financial advice documents against a 132-question regulatory checklist for a financial advice compliance client. Results were benchmarked against human auditors.
 
 - Ran 136 tracked evaluation runs, raising recall on the worst-performing case from 14% to 50%
 - Cut the cost per audit by **75%** (from $0.89 to $0.22)
@@ -90,7 +90,7 @@ Eddie was the lead developer on a platform that audits financial advice document
 
 **Pricing & Rebate Platform**
 
-Eddie is a lead developer on a pricing, rebate and sales planning platform for a global electronics manufacturer. It uses a .NET Clean Architecture API, Azure Functions that sync data from the client's data platform, and a React front end.
+Eddie is a developer on a pricing, rebate and sales planning platform for a global electronics manufacturer. It uses a .NET Clean Architecture API, Azure Functions that sync data from the client's data platform, and a React front end.
 
 **Internal AI Tools at SSW**
 
