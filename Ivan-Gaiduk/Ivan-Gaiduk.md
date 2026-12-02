@@ -31,26 +31,10 @@ quoteAuthor: "Anonymous"
 [[imgBadge]]
 | ![SQL Server](../badges/Developer-sql-server.png)
 
-## Broad Development Expertise
+Ivan Gaiduk is a Senior Software Engineer at SSW in Brisbane with over nine years of experience. He leads teams of up to five developers and writes code alongside them. He’s worked across the stack, from hardware integration and desktop applications to web software and cloud services. On Azure, his experience includes building backend services, connecting systems and moving existing applications to the cloud.
 
-Ivan brings over eight years of comprehensive software engineering experience, spanning backend microservices, mobile applications, and enterprise-scale systems. With a proven track record of architecting scalable solutions and leading complex technical initiatives, he excels at transforming business requirements into robust, maintainable software.
+Ivan can lead a project from the first specification review through to release. He works with you to decide what needs to be built and will say so if a simpler change would solve the problem. He uses Agile methods, including Scrum, and adapts how he plans the work to your team, budget and existing systems. He’s worked in both small and large organisations.
 
-## Cloud-Native Backend & Microservices Architecture
+Ivan puts as much care into checking software as he does into writing it. This covers all layers of the testing pyramid and software development lifecycle. He builds those checks into the delivery pipeline so the team gets early feedback and can release with confidence.
 
-As a seasoned software engineer, Ivan specializes in designing and building high-performance backend systems using ASP.NET Core and cloud-native architectures. His expertise includes modernizing legacy platforms, creating scalable microservices, and optimizing performance for high-throughput environments.
-
-## Enterprise Systems & Identity Management
-
-Ivan has worked extensively on identity management platforms supporting large-scale operations across multiple countries. He has maintained and enhanced monolithic applications to ensure secure, seamless authentication and authorization at enterprise scale.
-
-## Cross-Platform Development & Hardware Integration
-
-With hands-on experience in mobile development (Xamarin) and desktop applications (WPF), Ivan bridges software and hardware domains. He has integrated NFC/RFID solutions, industrial IoT devices, and offline-first synchronization to deliver reliable field-deployed systems.
-
-## Solution Architecture & Client Engagement
-
-Ivan partners with stakeholders to define architecture roadmaps, translate requirements into technical designs, and oversee end-to-end delivery. His focus on clear communication and pragmatic solutioning ensures alignment between business goals and technology implementation.
-
----
-
-Ivan combines deep technical expertise with a consultative approach, making him a trusted partner for delivering innovative, scalable software solutions to clients worldwide. Whether architecting cloud-native systems or guiding complex integrations, he drives results that propel business success.
+Ivan brings that same discipline to AI-assisted development. He helps teams use coding agents to deliver software faster. His strength is turning what you need into a clear specification and judging whether the software meets it. He’s comfortable delegating work to an agent and takes responsibility for the code he ships.
