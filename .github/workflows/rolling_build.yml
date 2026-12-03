@@ -9,6 +9,11 @@ on:
     - cron: '*/15 * * * *'
   workflow_dispatch:
 
+# actions: write lets the job start main-trigger-people-deploy.yml
+permissions:
+  contents: read
+  actions: write
+
 jobs:
   check-and-prepare:
     runs-on: ubuntu-latest
@@ -16,7 +21,7 @@ jobs:
     steps:
     # Download the file that contains "TRUE" if CRM Skills were updated
     - name: Check CRM Skills Updated Flag
-      uses: carlosperate/download-file-action@v1.0.3
+      uses: carlosperate/download-file-action@e85e0aa6262f13571d17a4a39687b26981c583dc # v1.0.3
       with:
         file-url: ${{ secrets.CRM_SKILLS_FLAG_URL }}
 
@@ -44,7 +49,7 @@ jobs:
     # Trigger the other workflow if the CRM data was updated
     - name: Build and deploy People
       if: steps.determine-deployment-trigger.outputs.should_trigger_deploy == 'TRUE'
-      uses: benc-uk/workflow-dispatch@v1
+      uses: benc-uk/workflow-dispatch@d004979be141727c7a17c28f603e2facc40d0855 # v1
       with:
         workflow: main-trigger-people-deploy.yml
         repo: SSWConsulting/SSW.People.Profiles
@@ -54,7 +59,7 @@ jobs:
     # If deployment was triggered, upload the file to Azure Blob Storage
     # The value of the file should be "FALSE" if deployment was triggered
     - name: Update CRM Skills Updated Flag File
-      uses: fixpoint/azblob-upload-artifact@v4.6
+      uses: fixpoint/azblob-upload-artifact@71a5afcc1eeef66a779f7d4cd593be177d956d02 # v4.6
       if: steps.determine-deployment-trigger.outputs.should_trigger_deploy == 'TRUE'
       with:
         connection-string: ${{ secrets.AZURE_STORAGE_CONNECTION_STRING }}
