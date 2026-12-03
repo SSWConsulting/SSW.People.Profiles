@@ -18,6 +18,9 @@ on:
   workflow_call:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   trigger-event:
     runs-on: ubuntu-latest
@@ -27,6 +30,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: SSWConsulting/SSW.People
+          persist-credentials: false
 
       - name: Find latest branch
         id: find_branch
@@ -43,7 +47,7 @@ jobs:
           repositories: SSW.People
 
       - name: Build and deploy People
-        uses: benc-uk/workflow-dispatch@v1
+        uses: benc-uk/workflow-dispatch@d004979be141727c7a17c28f603e2facc40d0855 # v1.3.3
         with:
           workflow: build-deploy-production.yml
           repo: SSWConsulting/SSW.People
