@@ -49,7 +49,7 @@ jobs:
     # Trigger the other workflow if the CRM data was updated
     - name: Build and deploy People
       if: steps.determine-deployment-trigger.outputs.should_trigger_deploy == 'TRUE'
-      uses: benc-uk/workflow-dispatch@d004979be141727c7a17c28f603e2facc40d0855 # v1
+      uses: benc-uk/workflow-dispatch@d004979be141727c7a17c28f603e2facc40d0855 # v1.3.3
       with:
         workflow: main-trigger-people-deploy.yml
         repo: SSWConsulting/SSW.People.Profiles
