@@ -7,11 +7,33 @@ quote: "Continuous improvement is better than delayed perfection"
 quoteAuthor: "Kaizen"
 ---
 
-I am a Business Development Executive @ SSW based in Sydney, Australia.
+**Business Development Executive | AI Opportunities, Government & Local Councils**
 
-I help businesses use technology to work smarter, grow faster, and solve problems that off the shelf software can't.
-Many organisations know they need to improve their systems or explore AI, but they're not sure where to start. I work with business leaders to understand their challenges, then connect them with the right experts at SSW to design and build solutions that make a real difference.
+Larry is a Business Development Executive at SSW, based in Canberra. He helps organisations identify where AI and modern software will deliver real value, and move from AI experiments to measurable business outcomes.
 
-Whether it's automating repetitive tasks, using AI to improve customer service, replacing outdated systems, building a new web or mobile application, or moving to the cloud, my goal is to help businesses invest in technology that delivers real business value.
+**Finding the Right AI Use Case**
 
-Outside of the Office 🏢 you'll find me either at a tennis court 🎾, discovering the next foodie spot 🌮 or booking my next trip ✈️ to Espain. 
+Whether they're just getting started or already experimenting, Larry helps leaders find the AI use cases worth pursuing, then brings in SSW engineers to talk through the options:
+
+* **AI agents and agentic engineering** – building software factories
+* **Automation** – removing repetitive, manual work from everyday processes
+* **Modernisation** – moving legacy systems onto modern .NET and Azure
+* **Custom-built applications** – web, mobile and business systems built around how your team works
+* **Business systems improvements** – finding the gaps that slow your team down
+
+**Government & Local Councils**
+
+From Canberra, Larry works closely with federal government departments and agencies, and engages with local councils. He is building SSW's presence and network within government, connecting SSW's leading engineers with government projects.
+
+**TinaCMS**
+
+Larry is the Account Executive for [TinaCMS](https://tina.io/), the open-source, Git-backed content management system built by SSW, and has used Tina himself. He helps teams see how TinaCMS can:
+
+* Let marketing and content teams edit website content visually, without waiting on developers
+* Keep content in Git alongside the code, so every change is versioned and reviewable
+* Give developers full control of the codebase and framework
+* Work with modern frameworks like Next.js
+
+**Personal Interests**
+
+Outside the office 🏢 you'll find Larry on a tennis court 🎾, discovering the next foodie spot 🌮 or booking his next trip ✈️ to Spain.
