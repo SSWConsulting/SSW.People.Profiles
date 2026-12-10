@@ -40,10 +40,10 @@ quoteAuthor: "Bjarne Stroustrup"
 [[imgBadge]]
 | ![Claude](../badges/Claude.png)
 
-Harley is a software developer passionate in the bleeding edge using C++, he is also a skilled Web Developer & DevOps fan specialising in not only backend but Full-Stack solutions using the latest technologies.
+Harley is a software developer passionate about bleeding edge technology predominantly using C++, he is also a skilled Web Developer & DevOps fan specialising in not only backend but Full-Stack solutions using the latest technologies.
 
 He joined SSW Newcastle through the **FireBootCamp** internship program, this helped teach him the skills necessary to write production grade solutions using ASP.NET and Angular.
-Upon receiving an offer for a Full Time developer position, he has been utilising this knowledge to deliver highly scalable solutions and communicate with key stakeholders everyday!
+Upon receiving an offer for a full time developer position, he has been utilising this knowledge to deliver highly scalable solutions and communicate with key stakeholders everyday!
 
 At SSW he works primarily on [TinaCloud](https://tina.io), building out state-of-the-art serverless CMS solutions & making sure all our systems are running effectively.
 Harley also takes security very seriously, he regularly tries to break his own systems to ensure that they meet the standards required when deploying complex platforms to the internet.
