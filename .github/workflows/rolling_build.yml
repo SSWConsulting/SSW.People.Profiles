@@ -21,7 +21,7 @@ jobs:
     steps:
     # Download the file that contains "TRUE" if CRM Skills were updated
     - name: Check CRM Skills Updated Flag
-      uses: carlosperate/download-file-action@e85e0aa6262f13571d17a4a39687b26981c583dc # v1.0.3
+      uses: carlosperate/download-file-action@7021d227a45dcf2f828612344b03f6f09a4f7cad # v2.0.3
       with:
         file-url: ${{ secrets.CRM_SKILLS_FLAG_URL }}
 
@@ -59,7 +59,7 @@ jobs:
     # If deployment was triggered, upload the file to Azure Blob Storage
     # The value of the file should be "FALSE" if deployment was triggered
     - name: Update CRM Skills Updated Flag File
-      uses: fixpoint/azblob-upload-artifact@71a5afcc1eeef66a779f7d4cd593be177d956d02 # v4.6
+      uses: fixpoint/azblob-upload-artifact@ad6103664e01d8802bb987c7ecead60d3b94d0ac # v4.10
       if: steps.determine-deployment-trigger.outputs.should_trigger_deploy == 'TRUE'
       with:
         connection-string: ${{ secrets.AZURE_STORAGE_CONNECTION_STRING }}
