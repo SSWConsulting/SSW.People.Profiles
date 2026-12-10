@@ -40,7 +40,7 @@ quoteAuthor: "Bjarne Stroustrup"
 [[imgBadge]]
 | ![Claude](../badges/Claude.png)
 
-Harley is a low level developer passionate in the bleeding edge using C++, he is also a skilled Web Developer & DevOps fan specialising in not only backend but Full-Stack solutions using the latest technologies.
+Harley is a software developer passionate in the bleeding edge using C++, he is also a skilled Web Developer & DevOps fan specialising in not only backend but Full-Stack solutions using the latest technologies.
 
 He joined SSW Newcastle through the **FireBootCamp** internship program, this helped teach him the skills necessary to write production grade solutions using ASP.NET and Angular.
 Upon receiving an offer for a Full Time developer position, he has been utilising this knowledge to deliver highly scalable solutions and communicate with key stakeholders everyday!
