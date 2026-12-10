@@ -7,6 +7,8 @@ quote: "Continuous improvement is better than delayed perfection"
 quoteAuthor: "Kaizen"
 ---
 
+[Click here to book a meeting with me](https://bookings.cloud.microsoft/bookwithme/user/41e704ec31264d9b9225612052cae8a3@ssw.com.au?anonymous&ismsaljsauthenabled&ep=plink)
+
 **Business Development Executive | AI Opportunities, Government & Local Councils**
 
 Larry is a Business Development Executive at SSW, based in Canberra. He helps organisations identify where AI and modern software will deliver real value, and move from AI experiments to measurable business outcomes.
