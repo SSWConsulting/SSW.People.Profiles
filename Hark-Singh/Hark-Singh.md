@@ -37,30 +37,30 @@ quoteAuthor: "Aristotle"
 [[imgBadge]]
 | ![TinaCMS](../badges/Developer-TinaCMS.png)
 
-Hark is a passionate **Full-Stack Developer**, who builds clean, reliable software with a focus on user experience and delivery discipline.
+Hark is a **Full-Stack Software Engineer** at SSW Newcastle. He enjoys building mobile apps, working with AI agents, and solving technical problems. He's friendly, easy to work with, and explains technical decisions in plain English.
 
-He joined SSW Newcastle through **FireBootCamp**, SSW's intensive, real-world training program for elite graduates, where he worked in a high-pressure, consultancy-style environment, building production-grade solutions using Angular, .NET, Clean Architecture, and Azure DevOps. After impressing the mentors and senior architects, he was invited to join SSW full-time.
+He joined SSW through **[FireBootCamp](https://www.firebootcamp.com/)**, where he built software using Angular, .NET, Clean Architecture, and Azure DevOps, before being invited to join SSW full-time.
 
-Since then, Hark has been applying those same standards on all projects: shipping features quickly, taking feedback well, and communicating clearly with stakeholders. Everyone finds him easy to work with. He's calm, friendly, and explains technical decisions in plain English.
+He works on [SSW EagleEye](https://ssweagleeye.com/), [TinaCMS](https://tina.io/), [TinaCloud](https://tina.io/docs/tinacloud), [SSW Rules](https://www.ssw.com.au/rules), and SSW Products. He is also on the support roster for a client logistics platform, covering production incidents in Australia. He also makes videos for [SSW TV](https://tv.ssw.com/).
 
+Hark builds AI agent workflows with Claude Code and Codex every day, and works with the Model Context Protocol (MCP) through SSW EagleEye.
 
 ## Technical Expertise
-* **Flutter** - Primary focus; passionate about crafting beautiful, performant mobile apps.  
-* **Backend-as-a-Service (BaaS) Platforms** - Proficient in Firebase and Supabase, leveraging them for authentication, storage, and real-time data handling.  
-* **Web Development**  
-  * Angular for front-end development  
-  * .NET (C#) for backend APIs using Clean Architecture principles  
-* **Testing & Automation** - Experienced with Playwright for end-to-end testing and browser automation.  
-* **DevOps & CI/CD** - Experienced with GitHub Actions, Azure DevOps, and continuous integration and deployment workflows.  
-* **Web3 & Blockchain** - Explored Solidity, Ethereum, and Polygon chains, and successfully deployed his own NFT collection.  
-* **App Store Experience** - Experienced in publishing apps on both the Apple App Store and Google Play Store.  
+* **AI & Agentic Engineering** - Claude Code, Codex, GitHub Copilot, MCP, and software factories that turn GitHub issues into reviewed pull requests.
+* **Flutter** - Cross-platform mobile apps.
+* **Full-Stack Development** - Angular, .NET (C#), and Clean Architecture.
+* **Testing & Automation** - Playwright and AI-assisted testing.
+* **Cloud & DevOps** - Azure, GitHub Actions, Azure DevOps, and CI/CD.
+* **Backend-as-a-Service** - Firebase and Supabase.
+* **Web3 & Blockchain** - Explored Solidity, Ethereum, and Polygon, and deployed his own NFT collection.
+* **App Store Experience** - Experienced in publishing apps on both the Apple App Store and Google Play Store.
 
 ## Beyond Tech
-* **[Tales of Hark - YouTube Channel](https://www.youtube.com/@talesofhark)** for sharing different aspects of Hark's life, including technical tutorials and personal stories.  
-* **Musical Hark** - Plays tabla at the Sikh temple.  
-* **Talkative** - Loves to talk and can chat on random topics for hours (a good listener too!).
+* **[Tales of Hark](https://www.youtube.com/@talesofhark)** - His YouTube channel for technical tutorials and stories from his life.
+* **Musical Hark** - When he's not tapping away at a keyboard, he's tapping away at a tabla at the Sikh temple.
+* **Talkative** - Loves a good conversation and can chat about random topics for hours (a good listener too!).
 
-> Hark is always eager to learn, collaborate, and improve - and he welcomes open feedback to help him grow.
+> Hark welcomes open feedback and enjoys learning from the people he works with.
 
 
 `youtube: https://www.youtube.com/embed/EUhQ1J-69KY`
@@ -68,6 +68,12 @@ Since then, Hark has been applying those same standards on all projects: shippin
 
 `youtube: https://www.youtube.com/embed/buaXi8Hh420`
 **Video: Vibe blogging with GitHub Copilot & TinaCMS | Hark Singh (9 min)**
+
+`youtube: https://www.youtube.com/embed/V_dDmX7O52k`
+**Video: TinaCMS + Fumadocs: Bring Visual Editing to Your Docs | Hark Singh | SSW TV**
+
+`youtube: https://www.youtube.com/embed/bgoviwhWNPE`
+**Video: Stop Losing Enterprise Deals: Azure Marketplace for Compliance & Trust | Hark Singh (3 min)**
 
 `youtube: https://www.youtube.com/embed/6l-lGpE-W4o`
 **Video: Tale of my first week at SSW as a Software Engineer (9 min)**
