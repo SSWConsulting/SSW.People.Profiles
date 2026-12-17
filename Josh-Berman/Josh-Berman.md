@@ -46,17 +46,37 @@ Josh joined SSW through the [FireBootCamp](https://firebootcamp.com/) work exper
 
 He is known for his clear communication, structured thinking, and ability to quickly understand complex systems. Josh consistently looks for ways to streamline workflows, reduce duplication, and improve overall development efficiency.
 
-## Professional Development
-
-Since joining SSW full-time, Josh has deepened his expertise in modern web development, working extensively with React and Next.js. Primarily focusing on the continual improvement TinaCMS, gaining experience in open-source collaboration and community support.
-
 Josh has represented SSW and TinaCMS at NDC Copenhagen (2024) and NDC Melbourne (2025), showcasing TinaCMS to hundreds of developers. He demonstrated how it enables teams to manage Markdown-based websites with a best-in-class editing experience, sharing practical, real-world use cases from SSW client and internal projects.
 
 Beyond the React and Next.js ecosystem, Josh has contributed to a range of enterprise and automation initiatives, including:
+- Developing AI-powered email filing and search for a client using Azure, MCP and Microsoft 365 Copilot
+- Building a software factory of AI agents that takes work from spec through to implementation, review and testing
+- Creating shared AI skills that streamline Daily Scrums, Sprint Reviews and monthly reporting across SSW
+- Building cross-platform applications using .NET MAUI as part of large-scale enterprise solutions
+- Designing and maintaining Power Automate flows to streamline internal business processes and improve operational efficiency
 
-- Building cross-platform applications using .NET MAUI as part of large-scale enterprise solutions  
-- Designing and maintaining Power Automate flows to streamline internal business processes and improve operational efficiency 
+## Technologies
 
+**Agentic AI**
+
+- Claude Code, GitHub Copilot, Codex
+- Model Context Protocol (MCP), multi-agent workflows, agent skills
+
+**Frontend**
+
+- React, Next.js, Astro, Angular, Blazor
+- TypeScript, JavaScript, Tailwind CSS
+
+**Backend & Cloud**
+
+- .NET, C#, EF Core, GraphQL, SQL, Python
+- Azure, AWS, Vercel, GitHub Actions
+
+**Mobile & Automation**
+
+- .NET MAUI, Power Automate, n8n
+
+  
 ## Strengths
 
 - Strong communicator with both technical and non-technical stakeholders
@@ -65,4 +85,12 @@ Beyond the React and Next.js ecosystem, Josh has contributed to a range of enter
 - Proactive learner who enjoys mastering new tools and frameworks  
 - Focused on quality, maintainability, and developer experience
 - Strong eye for UI and UX, with a focus on usability, accessibility, and clean, intuitive interfaces
+
+## Professional Development
+
+- Bachelor of Advanced Computing (Computer Science) - The University of Sydney
+- Bachelor of Commerce (Finance) - The University of Sydney
+- GitHub Certified: Agentic AI Developer (GH-600)
+- GitHub Copilot (GH-300)
+- SSW FireBootCamp graduate
 
