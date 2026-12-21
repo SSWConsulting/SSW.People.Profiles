@@ -54,4 +54,8 @@ Harley also takes security very seriously, he regularly tries to break his own s
 - **Security** - Harley is a skilled reverse engineer, security is the highest priority for him when delivering products.
 - **Testing & Automation** - Experienced with GitHub Actions, Azure DevOps, and common testing frameworks (xUnit, Playwright)
 
+## Videos
+
+`youtube: https://www.youtube.com/embed/S2twEGNsJto`
+
 ---
