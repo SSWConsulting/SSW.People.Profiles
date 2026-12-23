@@ -6,6 +6,7 @@ Welcome to People.SSW.Profiles (The Data in markdown)
   2019: All SSW Profiles automatically migrated from previous SharePoint site.
   2020: New SSW Employess manually add their profile - See [Wiki](https://github.com/SSWConsulting/SSW.People.Profiles/wiki) 
   Example Profile https://www.ssw.com.au/people/sample
+  Custom badges: if you add one to your profile, also add it to the [Badge Library](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/Badge-Library)
 
 
 # The Code (Developer Information) 
