@@ -1,7 +1,7 @@
 ---
 id: "16d216b8-9f10-ee11-8f6d-6045bd3df60a"
 
-qualifications: ""
+qualifications: "Bachelor of Advanced Computing, Computer Science"
 
 quote: "In the end, we only regret the chances we didn't take."
 quoteAuthor: "Lewis Carroll"
