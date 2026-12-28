@@ -19,7 +19,7 @@ jobs:
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
     # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     # Update the config
     - name: Update the config
@@ -29,7 +29,7 @@ jobs:
         git checkout -b update-assign-by-files-config
             
     - name: Download the updated configuration file
-      uses: carlosperate/download-file-action@e85e0aa6262f13571d17a4a39687b26981c583dc # v1.0.3
+      uses: carlosperate/download-file-action@7021d227a45dcf2f828612344b03f6f09a4f7cad # v2.0.3
       with:
         file-url: ${{ secrets.SSW_ASSIGN_BY_FILES_URL }}
         file-name: "assign-by-files.yml"
