@@ -10,10 +10,16 @@ quoteAuthor: "Anonymous"
 | ![Azure AI Fundamentals](../badges/Certification-microsoft-azure-ai-fundamentals.png)
 
 [[imgBadge]]
+| ![.NET](../badges/Developer-dotnet-core.png)
+
+[[imgBadge]]
 | ![C-Sharp.png](../badges/Developer-c-sharp.png)
 
 [[imgBadge]]
 | ![Angular.png](../badges/Developer-angular.png)
+
+[[imgBadge]]
+| ![React](../badges/Developer-react.png)
 
 [[imgBadge]]
 | ![GitHub](../badges/Developer-github.png)
@@ -32,6 +38,9 @@ quoteAuthor: "Anonymous"
 
 [[imgBadge]]
 | ![Next.js](../badges/Developer-nextjs.png)
+
+[[imgBadge]]
+| ![Node.js](../badges/Developer-node-js.png)
 
 Lewis is a **Software Developer** based in the SSW Sydney office, specialising in AI-powered application development. He holds a Bachelor of Computer Science from the University of New South Wales and is a graduate of SSW's [FireBootCamp](https://firebootcamp.com/).
 
