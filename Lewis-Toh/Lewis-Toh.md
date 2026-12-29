@@ -131,7 +131,7 @@ Lewis works across the full stack and has experience integrating modern AI capab
 
 ### [FireBootCamp](https://firebootcamp.com/)
 
-Lewis is a FireBootCamp graduate who now runs the program — training the next generation of developers in .NET, SQL, and Angular.
+Lewis is a FireBootCamp graduate who now runs the program - training the next generation of developers in .NET, SQL, and Angular.
 
 ### [YakShaver](https://yakshaver.ai) - Make the Perfect PBI in Seconds (AI Powered)
 
