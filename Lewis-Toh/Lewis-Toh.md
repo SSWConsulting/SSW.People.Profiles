@@ -42,15 +42,11 @@ Lewis works across the full stack and has experience integrating modern AI capab
 
 ## Client Projects
 
-### Client Work - Modernising
-
-Lewis is helping a client modernise how their teams build, ship and support software, from source control through to AI-assisted development.
-
 <style>
 .ltw{margin:.5rem 0 2rem;border-top:2px solid #333}
 .ltw .r{display:grid;grid-template-columns:300px minmax(0,1fr);gap:36px;padding:26px 0;border-bottom:1px solid rgba(0,0,0,.15);align-items:center}
 .ltw svg{width:100%;height:auto;display:block}
-.ltw h4{margin:0 0 6px}
+.ltw h3{margin:0 0 6px}
 .ltw p{margin:0 0 8px!important;max-width:62ch}
 .ltw .t{color:rgba(0,0,0,.6);font-size:.875rem}
 @media(max-width:760px){.ltw .r{grid-template-columns:1fr;gap:16px}.ltw svg{max-width:300px}}
@@ -69,7 +65,7 @@ Lewis is helping a client modernise how their teams build, ship and support soft
 </svg>
 </div>
 <div>
-<h4>Moving from Bitbucket to GitHub</h4>
+<h3>Moving from Bitbucket to GitHub</h3>
 <p>Migrating repositories to GitHub, so code, reviews and automation live in one place.</p>
 <p class="t">Bitbucket, GitHub</p>
 </div></div>
@@ -87,7 +83,7 @@ Lewis is helping a client modernise how their teams build, ship and support soft
 </svg>
 </div>
 <div>
-<h4>Automating builds and deployments</h4>
+<h3>Automating builds and deployments</h3>
 <p>Putting CI/CD best practices in place, with GitHub Actions for builds and Octopus Deploy for automated deployments.</p>
 <p class="t">GitHub Actions, Octopus Deploy</p>
 </div></div>
@@ -103,17 +99,27 @@ Lewis is helping a client modernise how their teams build, ship and support soft
 </svg>
 </div>
 <div>
-<h4>Better AI usage across the company</h4>
+<h3>Better AI usage across the company</h3>
 <p>Improving how teams company-wide work with AI by packaging good practices into reusable skills.</p>
 <p class="t">Claude, AI skills</p>
 </div></div>
+<div class="r">
+<div>
+<svg viewBox="0 0 300 150" role="img" aria-label="An older data portal upgraded to a modern one" fill="none" stroke="#333" stroke-width="2">
+<rect x="3" y="20" width="112" height="110" fill="#eee" stroke="#999"/>
+<path d="M3 38h112M40 38v92M78 38v92M3 61h112M3 84h112M3 107h112" stroke="#aaa"/>
+<path d="M130 75h36m-7-6 7 6-7 6" stroke="#cc4141"/>
+<rect x="181" y="20" width="116" height="110" rx="4" fill="#fff"/>
+<path d="M181 40h116"/>
+<path d="M203 112V88M227 112V70M251 112V80M275 112V56" stroke="#cc4141" stroke-width="12"/>
+</svg>
 </div>
-
-### Harrier
-
-Lewis worked on upgrading Harrier's Data Portal, modernizing the application using .NET and Angular.
-
-Relevant technologies: .NET, Angular
+<div>
+<h3>Upgrading a data portal</h3>
+<p>Upgraded a client's data portal, modernising the application with .NET and Angular.</p>
+<p class="t">.NET, Angular</p>
+</div></div>
+</div>
 
 ## Internal Projects
 
