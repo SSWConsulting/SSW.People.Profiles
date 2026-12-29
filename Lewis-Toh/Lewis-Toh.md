@@ -139,7 +139,7 @@ Relevant technologies: Next.js, .NET, Electron, SQL, Azure
 
 Lewis is currently part of the SSW.AI team, contributing to a range of internal AI projects that drive innovation and productivity across the company. The team focuses on building and improving AI-powered tools and workflows used by SSW staff and clients.
 
-**CrystalBall**: Lewis is a contributor to CrystalBall, a Next.js web app that compares timesheet hours with the backlog points completed in Azure DevOps and GitHub.
+Lewis is a key contributor to CrystalBall, an app that compares timesheet hours with the backlog points completed in Azure DevOps and GitHub.
 
 ## Videos
 
