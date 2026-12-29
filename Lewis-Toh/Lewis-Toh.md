@@ -19,9 +19,6 @@ quoteAuthor: "Anonymous"
 | ![GitHub](../badges/Developer-github.png)
 
 [[imgBadge]]
-| ![Octopus Deploy](../badges/Developer-octopus-deploy.png)
-
-[[imgBadge]]
 | ![Claude](../badges/Claude.png)
 
 [[imgBadge]]
